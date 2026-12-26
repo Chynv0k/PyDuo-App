@@ -1,0 +1,6 @@
+{
+  "name": "PyDuo",
+  "description": "Plataforma gamificada de aprendizado de Python combinada com uma prévia moderna de IDE e o mascote hacker DUO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
